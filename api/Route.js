@@ -9,6 +9,7 @@ export async function POST(req) {
   const payLoad = await headers();
   const svixHeaders = {
     "svix-id": payLoad.get("svix-id"),
+    "svix-timestamp": payLoad.get("svix-timestamp"),
     "svix-signature": payLoad.get("svix-signature"),
   };
 
