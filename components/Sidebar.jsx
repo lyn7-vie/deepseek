@@ -2,13 +2,13 @@ import React from "react";
 import { useState } from "react";
 import Image from "next/image";
 import { assets } from "@/assets/assets";
-import { useClerk, userButton } from "@clerk/nextjs";
+import { useClerk, UserButton } from "@clerk/nextjs";
 import Chat from "./Chat";
-import { useContext } from "@/context/Context";
+import { useAppContext } from "@/context/Context";
 
 const Sidebar = ({ expand, setExpand }) => {
   const { openSignIn } = useClerk();
-  const { user } = useContext();
+  const { user } = useAppContext();
   const [openMenu, setOpenMenu] = useState({ id: 0, open: false });
   return (
     <div
@@ -124,7 +124,7 @@ const Sidebar = ({ expand, setExpand }) => {
           ${expand ? "hover:bg-white/10 rounded-lg" : "justify-center w-full"}`}
       >
         {user ? (
-          <userButton />
+          <UserButton />
         ) : (
           <Image src={assets.profile_icon} alt="Profile" className="w-7" />
         )}

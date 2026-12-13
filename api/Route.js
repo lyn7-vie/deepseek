@@ -2,7 +2,7 @@ import { Webhook } from "svix";
 import connectDB from "@/config/db";
 import User from "@/models/User";
 import { headers } from "next/headers";
-import { NextRequest } from "next/dist/server/web/exports";
+import { NextResponse } from "next/server";
 
 export async function POST(req) {
   const WH = new Webhook(process.env.Sign_Secret);
@@ -42,5 +42,5 @@ export async function POST(req) {
     default:
       break;
   }
-  return NextRequest.json({ message: "Event Received." });
+  return NextResponse.json({ message: "Event Received." });
 }
