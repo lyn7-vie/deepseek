@@ -8,6 +8,11 @@ const Message = ({ role, content }) => {
   useEffect(() => {
     Prism.highlightAll();
   }, [content]);
+
+  const copyMessage = () => {
+    navigator.clipboard.writeText(content);
+    toast.success("Copied.");
+  };
   return (
     <div className="flex flex-col items-center w-full max-w-3xl text-sm">
       <div
@@ -23,6 +28,7 @@ const Message = ({ role, content }) => {
               {role === "user" ? (
                 <>
                   <Image
+                    onClick={copyMessage}
                     src={assets.copy_icon}
                     alt=""
                     className="w-4 cursor-pointer"
@@ -31,6 +37,7 @@ const Message = ({ role, content }) => {
               ) : (
                 <>
                   <Image
+                    onClick={copyMessage}
                     src={assets.copy_icon}
                     alt=""
                     className="w-4 cursor-pointer"
