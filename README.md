@@ -83,4 +83,3 @@ This project is an independent learning exercise and should not be considered an
 
 **Completed**
 
-This project is still under development and is being used for continuous learning and practical development experience.
