@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DeepSeek Clone
 
-## Getting Started
+A practice project inspired by an online development tutorial, built to improve my understanding of modern web development and full-stack application development.
 
-First, run the development server:
+This project recreates an AI chat interface and explores how frontend and backend technologies work together.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Purpose
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project was developed strictly for educational and development purposes. It is a personal learning project created to practise coding, understand application architecture, and improve my technical skills.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+It is not an official DeepSeek product and is not affiliated with or endorsed by DeepSeek.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technologies Used
 
-## Learn More
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- Node.js
+- MongoDB
+- Mongoose
+- Clerk Authentication
+- Axios
 
-To learn more about Next.js, take a look at the following resources:
+## Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- User authentication
+- Chat interface
+- Chat creation and management
+- Message handling
+- Database integration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Installation and Setup
 
-## Deploy on Vercel
+1. Clone this repository:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Navigate to the project directory:
+
+   ```bash
+   cd deepseek
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env.local` file in the root directory and configure the required environment variables.
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open (http://localhost:3000) in your browser.
+
+## Tutorial Reference
+
+This project was developed with reference to an online tutorial.
+
+- Tutorial: https://youtu.be/uJPa_18Zf1I
+- Original tutorial creator: GreatStack 
+
+The tutorial is acknowledged as the learning reference for this project.
+
+## Disclaimer and Credits
+
+This project is created solely for educational, learning, and development purposes. It is not intended for commercial use.
+
+Some images, icons, designs, or other assets used in this project may be sourced from the original tutorial or other third-party sources. All such materials remain the property of their respective owners and creators.
+
+Credits and ownership of third-party materials belong to their respective copyright holders. Their inclusion in this repository does not imply ownership or a claim of rights over those materials.
+
+This project is an independent learning exercise and should not be considered an official product or representation of any referenced brand or service.
+
+## Project Status
+
+**Completed**
+
+This project is still under development and is being used for continuous learning and practical development experience.
